@@ -779,7 +779,7 @@ Drei perspektivische optionale Schnittstellen besitzen derzeit noch keinen katal
 
 `system-explorer` erzwingt lückenlose Qualitätssicherung durch automatisierte Testsuiten, striktes Linting, Bytecode-Kompilierung und Vertragstests:
 
-- **Pytest-Suite**: 256 Tests (zuzüglich 26 Subtests) mit `--basetemp=.pytest_temp` und 100% Erfolgsquote.
+- **Pytest-Suite**: 256 Tests (zuzüglich 26 Subtests) mit am Repository verankerter Temp-Basis (`conftest.py`) und 100% Erfolgsquote.
 - **Ruff AST Linter**: Vollständige Konformität mit PEP 8 und modernen Python 3.10+ Lint-Standards (`ruff check src tests`).
 - **Python Bytecode-Kompilierung**: Verifiziert über alle Quellbäume (`python -m compileall -q src tests`).
 - **Vertrags- & Metadaten-Invarianten**: Validiert in `tests/test_metadata.py` und `tests/test_versioning.py`.

@@ -762,7 +762,7 @@ Three prospective optional capability integrations do not yet have a cataloged m
 
 `system-explorer` enforces comprehensive quality assurance through automated test suites, strict linting, bytecode compilation, and contract validation:
 
-- **Pytest Suite**: 256 tests (plus 26 subtests) executed with `--basetemp=.pytest_temp` and 100% green pass rate.
+- **Pytest Suite**: 256 tests (plus 26 subtests) executed with a repository-anchored temp base (`conftest.py`) and 100% green pass rate.
 - **Ruff AST Linter**: Complete compliance with PEP 8 and modern Python 3.10+ lint standards (`ruff check src tests`).
 - **Python Bytecode Compilation**: Verified across all source trees (`python -m compileall -q src tests`).
 - **Contract & Metadata Invariants**: Validated in `tests/test_metadata.py` and `tests/test_versioning.py`.

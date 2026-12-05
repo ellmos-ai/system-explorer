@@ -391,7 +391,11 @@ class SystemExplorerMetadataTests(unittest.TestCase):
         self.assertIn("[tool.pytest.ini_options]", pyproject)
         self.assertIn('minversion = "7.0"', pyproject)
         self.assertIn('testpaths = ["tests"]', pyproject)
-        self.assertIn('addopts = "-ra -v --basetemp=.pytest_temp"', pyproject)
+        self.assertIn('addopts = "-ra -v"', pyproject)
+        # A relative --basetemp in addopts resolves against the caller's CWD and is wiped on startup.
+        self.assertNotIn("--basetemp", pyproject)
+        conftest = (self.root / "conftest.py").read_text(encoding="utf-8")
+        self.assertIn('config.rootpath / ".pytest_temp"', conftest)
         self.assertIn("norecursedirs = [", pyproject)
 
     def test_changelog_recent_pfad_a_entry(self) -> None:
