@@ -90,7 +90,7 @@ system_explorer = ["web/*", "py.typed"]
 minversion = "7.0"
 testpaths = ["tests"]
 pythonpath = ["src"]
-addopts = "-ra -v --basetemp=.pytest_temp"
+addopts = "-ra -v"
 norecursedirs = [".git", ".pytest_temp", ".pytest_tmp*", ".hypothesis", ".turbo", ".nyc_output", ".tox"]
 xfail_strict = true
 
