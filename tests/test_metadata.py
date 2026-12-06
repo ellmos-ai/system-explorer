@@ -712,7 +712,7 @@ class SystemExplorerMetadataTests(unittest.TestCase):
         """Verify pyproject.toml references CONTRIBUTING.md in license-files and project.urls."""
         pyproject_text = (self.root / "pyproject.toml").read_text(encoding="utf-8")
         self.assertIn('"CONTRIBUTING.md"', pyproject_text)
-        self.assertIn('Contributing = "https://github.com/ellmos-ai/system-explorer/blob/main/CONTRIBUTING.md"', pyproject_text)
+        self.assertIn('Contributing = "https://github.com/open201miles/system-explorer/blob/main/CONTRIBUTING.md"', pyproject_text)
 
     def test_extended_lock_and_os_defense_in_gitignore(self) -> None:
         """Verify .gitignore contains extended OS noise, TASKPLAN, and specific LOCK patterns."""

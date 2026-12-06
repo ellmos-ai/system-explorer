@@ -2,7 +2,7 @@
 
 **Audit Date:** 2026-10-02<br>
 **Auditor:** Antigravity / Gemini via `[AI_MODULES_CARE]`<br>
-**Target Repo:** `ellmos-ai/system-explorer`<br>
+**Target Repo:** `open201miles/system-explorer`<br>
 
 ---
 

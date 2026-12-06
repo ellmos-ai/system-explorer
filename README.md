@@ -3,7 +3,7 @@
 <img src="assets/banner.png" width="100%" alt="System Explorer banner">
 
 [![Version](https://img.shields.io/badge/version-0.4.2-blue.svg)](pyproject.toml)
-[![CI](https://github.com/ellmos-ai/system-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/system-explorer/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/system-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/system-explorer/actions/workflows/ci.yml)
 [![Pytest](https://img.shields.io/badge/Pytest-251%20passed-brightgreen.svg)](tests)
 [![Python 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
@@ -14,7 +14,7 @@
 [![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Plain--Text-brightgreen.svg)](THIRD_PARTY_LICENSES.txt)
 [![Contributing](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![Dependabot](https://img.shields.io/badge/Dependabot-Active-brightgreen.svg)](.github/dependabot.yml)
-[![Verified: 2026-11-14](https://img.shields.io/badge/Verified-2026--11--14-brightgreen.svg)](https://github.com/ellmos-ai/system-explorer)
+[![Verified: 2026-11-14](https://img.shields.io/badge/Verified-2026--11--14-brightgreen.svg)](https://github.com/open201miles/system-explorer)
 [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -722,18 +722,18 @@ Three prospective optional capability integrations do not yet have a cataloged m
 
 | Tool | Focus & Purpose |
 |------|-----------------|
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | Canonical policy management & evaluation contracts |
-| [`sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | SQLite replication & delta sync bridge |
-| [`coma`](https://github.com/ellmos-ai/coma) | Context Manager & Semantic Router for LLM agents |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | Canonical policy management & evaluation contracts |
+| [`sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | SQLite replication & delta sync bridge |
+| [`coma`](https://github.com/open201miles/coma) | Context Manager & Semantic Router for LLM agents |
 | [`automation-master`](https://github.com/ellmos-ai/automation-master) | Enterprise automation orchestration & scheduling |
 | [`ellmos-delegation-authority`](https://github.com/ellmos-ai/ellmos-delegation-authority) | Fail-closed signed delegation grant & capture authority |
-| [`ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Unified MCP control plane for tools, profiles & decisions |
-| [`ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | High-performance filesystem manipulation MCP server |
-| [`ellmos-codecommander-mcp`](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code intelligence, AST refactoring & structural edit MCP server |
-| [`n8n-manager-mcp`](https://github.com/ellmos-ai/n8n-manager-mcp) | Visual workflow automation & node configuration MCP server |
-| [`lock-master`](https://github.com/ellmos-ai/lock-master) | Cross-process atomic lock management & resource leasing |
-| [`ticket-master`](https://github.com/ellmos-ai/ticket-master) | Deterministic task tracking & atomic ticket ledger |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | Transactional git state management & atomic branch operations |
+| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | Unified MCP control plane for tools, profiles & decisions |
+| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | High-performance filesystem manipulation MCP server |
+| [`ellmos-codecommander-mcp`](https://github.com/open201miles/codecommander-mcp) | Code intelligence, AST refactoring & structural edit MCP server |
+| [`n8n-manager-mcp`](https://github.com/open201miles/n8n-manager-mcp) | Visual workflow automation & node configuration MCP server |
+| [`lock-master`](https://github.com/open201miles/lock-master) | Cross-process atomic lock management & resource leasing |
+| [`ticket-master`](https://github.com/open201miles/ticket-master) | Deterministic task tracking & atomic ticket ledger |
+| [`clutch`](https://github.com/open201miles/clutch) | Transactional git state management & atomic branch operations |
 | [`DevCenter`](https://github.com/dev-bricks/DevCenter) | Developer workstation hub & tool registry |
 | [`CodeBox`](https://github.com/dev-bricks/CodeBox) | Sandboxed code execution & test harness |
 | [`MethodenAnalyser`](https://github.com/dev-bricks/MethodenAnalyser) | Code complexity & method structure analysis |
