@@ -84,7 +84,7 @@ Verbindliche Sicherheits-SLA: 48 Stunden Reaktionszeit auf Meldungen, 5 Tage Tri
 ### Erste Schritte
 
 ```bash
-git clone https://github.com/ellmos-ai/system-explorer.git
+git clone https://github.com/open201miles/system-explorer.git
 cd system-explorer
 pip install -e ".[dev]"
 pytest -ra -v
@@ -177,7 +177,7 @@ Enterprise coordinated vulnerability disclosure: 48-hour initial response, 5-day
 ### Getting Started
 
 ```bash
-git clone https://github.com/ellmos-ai/system-explorer.git
+git clone https://github.com/open201miles/system-explorer.git
 cd system-explorer
 pip install -e ".[dev]"
 pytest -ra -v
